@@ -179,3 +179,14 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Результаты выполнения программ
+/results/*
+
+# Временные файлы
+*.tmp
+*.bak
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
